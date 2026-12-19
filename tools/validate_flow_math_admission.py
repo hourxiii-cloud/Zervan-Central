@@ -23,7 +23,9 @@ def validate(root=ROOT):
             raise ValueError(f'registered flow-math {key} hash mismatch')
     if component['originating_candidate_commit'] != a['originating_candidate_commit'] or component['transport_artifact_sha256'] != a['transport_artifact_sha256']:
         raise ValueError('originating candidate or transport digest registry mismatch')
-    if a['release'] != version['version'] or version['flow_math_admission'] != admission_path:
+    if registry.get('active_release') != version['version']:
+        raise ValueError('active release mismatch')
+    if component['source_release'] != a['release'] or version['flow_math_admission'] != admission_path:
         raise ValueError('release or admission route mismatch')
     if (a['authority'], a['human_gate'], a['originating_data_mutation']) != ('NONE', 'ACTIVE', 'DISALLOWED'):
         raise ValueError('control drift')
