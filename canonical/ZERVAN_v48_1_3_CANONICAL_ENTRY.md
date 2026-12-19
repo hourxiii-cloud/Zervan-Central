@@ -72,3 +72,25 @@ Osprey implementation and standing remain unchanged.
 Authority NONE.
 Human Gate ACTIVE.
 No Compression Out ACTIVE.
+
+
+## Inherited middleware and relational-flow component bindings
+
+The active v48.1.3 release preserves inherited, separately admitted components through the component registry. Their source-release identity is preserved and MUST NOT be rewritten as v48.1.3.
+
+Required inherited middleware surfaces:
+- `/canonical/middleware/ZERVAN_MIDDLEWARE_ADMISSION.json`
+- `/canonical/middleware/ZERVAN_MANDATORY_MIDDLEWARE_CONTRACT.md`
+- `/verification/middleware/MIDDLEWARE_PROMOTION_RECEIPT.json`
+
+Required relational-flow surfaces:
+- `/canonical/geometry/FLOW_MATH_ADMISSION.json`
+- `/canonical/geometry/RELATIONAL_FLOW_PRESSURE_VORTEX_CROSS_SCALE_GEOMETRY.md`
+- `/canonical/geometry/RELATIONAL_FLOW_MATHEMATICS.md`
+- `/canonical/geometry/FLOW_MATH_ORIGIN_CONTRACT.md`
+- `/verification/v47.8/PROMOTION_RECEIPT.json`
+- `/verification/v47.8/FLOW_MATH_PORT_RECEIPT.md`
+
+Binding rule: active release identity remains vTemporal.48.1.3. Middleware retains source release vTemporal.42.5.4. Relational flow mathematics retains source release vTemporal.47.8.0 and its recorded v42.5.4 originating candidate lineage. Component inheritance does not promote runtime, physical, or external-action claims.
+
+Authority NONE. Human Gate ACTIVE. No Compression Out ACTIVE.
