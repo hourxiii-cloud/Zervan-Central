@@ -16,3 +16,7 @@ jobs:
           python-version: '3.12'
       - name: Validate active release contract
         run: python3 scripts/validate_active_release_authority.py
+      - name: Install repository-gate dependency
+        run: python3 -m pip install jsonschema==4.26.0
+      - name: Repository gate (make check)
+        run: make check
